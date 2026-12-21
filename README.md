@@ -1,5 +1,7 @@
 # Claude 红绿灯 🚦
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 一个迷你 USB 红绿灯硬件，实时显示 Claude Code 的状态：
 
 | 灯色 | 含义 | 触发时机 |
@@ -109,3 +111,7 @@ agent 把每台的会话分别纳入聚合，按 **🟡等你 > 🔴推理 > �
 ## 当前进度
 
 见 [TODO.md](./TODO.md)。
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
